@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Retro Editorial One-Pager</title>
+
+    <!-- Fonts: bold display + clean sans -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <div class="page-stage">
+      <header class="top-bar">
+        <div class="top-bar__meta">
+          <span class="top-bar__name">Your Name</span>
+          <span class="top-bar__role">Photographer · Creative · Researcher</span>
+        </div>
+
+        <nav class="top-bar__nav">
+          <button class="nav-link" data-scroll-target="#about">About</button>
+          <button class="nav-link" data-scroll-target="#news">News</button>
+          <button class="nav-link" data-scroll-target="#projects">Projects</button>
+          <button class="nav-link" data-scroll-target="#publications">
+            Publications
+          </button>
+        </nav>
+
+        <div class="top-bar__actions">
+          <button
+            class="pill-button pill-button--light"
+            data-external-link="https://example.com/cv.pdf"
+          >
+            CV
+          </button>
+          <button
+            class="pill-button pill-button--light"
+            data-external-link="https://scholar.google.com"
+          >
+            Google Scholar
+          </button>
+          <button
+            class="pill-button pill-button--outline"
+            data-external-link="https://linkedin.com"
+          >
+            LinkedIn
+          </button>
+          <button
+            class="pill-button pill-button--outline"
+            data-external-link="https://instagram.com"
+          >
+            Instagram
+          </button>
+        </div>
+      </header>
+
+      <main class="deck">
+        <!-- HERO / COVER -->
+        <section class="slide slide--hero slide--dark" id="hero">
+          <div class="slide__inner slide__inner--hero">
+            <div class="hero__text-column">
+              <div class="hero__curve-wrap" aria-hidden="true">
+                <svg
+                  class="hero__curve-svg"
+                  viewBox="0 0 600 300"
+                  preserveAspectRatio="xMidYMid meet"
+                >
+                  <defs>
+                    <path
+                      id="hero-arc"
+                      d="M 50 220 Q 300 40 550 220"
+                    />
+                  </defs>
+                  <text
+                    class="hero__curve-text"
+                    textLength="520"
+                    lengthAdjust="spacingAndGlyphs"
+                  >
+                    <textPath href="#hero-arc" startOffset="50%">
+                      PORTFOLIO &nbsp; PORTFOLIO &nbsp; PORTFOLIO
+                    </textPath>
+                  </text>
+                </svg>
+              </div>
+
+              <h1 class="hero__title">
+                BOLD <span>VISUAL</span> STORIES
+              </h1>
+
+              <p class="hero__tagline">
+                A retro-modern editorial portfolio weaving photography, projects,
+                and research into one continuous story.
+              </p>
+
+              <div class="hero__meta">
+                <span class="meta-label meta-label--left">
+                  YOUR NAME · PORTFOLIO
+                </span>
+                <span class="meta-label meta-label--right">
+                  2026 · AVAILABLE FOR COMMISSIONS
+                </span>
+              </div>
+            </div>
+
+            <div class="hero__visual-column">
+              <div class="hero__portrait-wrap">
+                <div class="hero__circle-outline"></div>
+                <div class="hero__portrait" aria-hidden="true">
+                  <!-- Replace background image in CSS or add <img> if you have assets -->
+                </div>
+              </div>
+
+              <svg
+                class="hero__arrow"
+                viewBox="0 0 200 120"
+                aria-hidden="true"
+              >
+                <defs>
+                  <marker
+                    id="arrowhead"
+                    markerWidth="6"
+                    markerHeight="6"
+                    refX="5"
+                    refY="3"
+                    orient="auto"
+                  >
+                    <path d="M0,0 L6,3 L0,6 z" />
+                  </marker>
+                </defs>
+                <path
+                  d="M10 90 Q 80 10 180 30"
+                  fill="none"
+                  stroke-width="1.5"
+                  marker-end="url(#arrowhead)"
+                />
+              </svg>
+
+              <p class="hero__arrow-label">
+                Selected work, projects &amp; publications below
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="slide slide--light" id="about">
+          <div class="slide__inner slide__inner--two-col">
+            <div class="slide__col slide__col--visual">
+              <div class="about__photo-stack">
+                <div class="about__photo about__photo--primary"></div>
+                <div class="about__photo about__photo--secondary"></div>
+              </div>
+            </div>
+
+            <div class="slide__col slide__col--text">
+              <h2 class="section-heading">ABOUT ME</h2>
+              <p class="body-text">
+                I combine photography, storytelling, and research to build visual
+                narratives that feel cinematic yet grounded. My work spans
+                editorial portraiture, documentary-inspired projects, and
+                interdisciplinary collaborations with designers and researchers.
+              </p>
+              <p class="body-text">
+                Recent collaborations include visual essays for creative
+                studios, long-form documentary projects, and research-driven
+                publications exploring identity, space, and memory.
+              </p>
+
+              <ul class="meta-list">
+                <li>
+                  <span class="meta-label-sub">LOCATION</span>
+                  <span class="meta-value">City, Country</span>
+                </li>
+                <li>
+                  <span class="meta-label-sub">FOCUS</span>
+                  <span class="meta-value">
+                    Editorial · Portrait · Research-based practice
+                  </span>
+                </li>
+                <li>
+                  <span class="meta-label-sub">AVAILABLE FOR</span>
+                  <span class="meta-value">
+                    Commissions · Collaborations · Talks &amp; Workshops
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- RECENT NEWS -->
+        <section class="slide slide--dark" id="news">
+          <div class="slide__inner slide__inner--toc">
+            <div class="slide__col slide__col--text">
+              <p class="section-label">LATEST</p>
+              <h2 class="section-heading section-heading--bottom">
+                RECENT NEWS
+              </h2>
+            </div>
+
+            <div class="slide__col slide__col--list">
+              <ul class="nav-list">
+                <li>
+                  <span class="nav-list__title">
+                    Solo Exhibition — &ldquo;Cities in Between&rdquo;
+                  </span>
+                  <span class="nav-list__meta">2026 · Gallery Name</span>
+                </li>
+                <li>
+                  <span class="nav-list__title">
+                    Guest Lecture — Visual Narratives &amp; Memory
+                  </span>
+                  <span class="nav-list__meta">
+                    2025 · University / Institution
+                  </span>
+                </li>
+                <li>
+                  <span class="nav-list__title">
+                    Residency — Research &amp; Practice
+                  </span>
+                  <span class="nav-list__meta">
+                    2025 · Program / Organization
+                  </span>
+                </li>
+                <li>
+                  <span class="nav-list__title">
+                    Feature — Selected Work in Publication
+                  </span>
+                  <span class="nav-list__meta">
+                    2024 · Magazine / Journal
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="slide slide--light" id="projects">
+          <div class="slide__inner slide__inner--projects">
+            <div class="slide__projects-header">
+              <div class="slide__col slide__col--text">
+                <p class="section-label">SELECTED</p>
+                <h2 class="section-heading">PROJECTS</h2>
+                <p class="body-text">
+                  A selection of editorial, documentary, and research-driven
+                  projects. Each series explores people, place, and memory
+                  through bold, cinematic imagery.
+                </p>
+              </div>
+            </div>
+
+            <div class="project-grid" aria-label="Selected project thumbnails">
+              <div class="project-grid__item">
+                <div class="project-grid__thumb"></div>
+                <div class="project-grid__meta">
+                  <p class="project-grid__title">Night Walks</p>
+                  <p class="project-grid__desc">
+                    A nocturnal portrait series tracing quiet rituals in the
+                    city.
+                  </p>
+                </div>
+              </div>
+              <div class="project-grid__item">
+                <div class="project-grid__thumb"></div>
+                <div class="project-grid__meta">
+                  <p class="project-grid__title">Soft Architecture</p>
+                  <p class="project-grid__desc">
+                    Images of people inhabiting transitional, in-between spaces.
+                  </p>
+                </div>
+              </div>
+              <div class="project-grid__item">
+                <div class="project-grid__thumb"></div>
+                <div class="project-grid__meta">
+                  <p class="project-grid__title">Family Margins</p>
+                  <p class="project-grid__desc">
+                    An ongoing documentary project on family archives and
+                    memory.
+                  </p>
+                </div>
+              </div>
+              <div class="project-grid__item">
+                <div class="project-grid__thumb"></div>
+                <div class="project-grid__meta">
+                  <p class="project-grid__title">Interiors</p>
+                  <p class="project-grid__desc">
+                    Quiet, staged interiors that blur fiction and documentary.
+                  </p>
+                </div>
+              </div>
+              <div class="project-grid__item">
+                <div class="project-grid__thumb"></div>
+                <div class="project-grid__meta">
+                  <p class="project-grid__title">Field Notes</p>
+                  <p class="project-grid__desc">
+                    Research images, test frames, and process documentation.
+                  </p>
+                </div>
+              </div>
+              <div class="project-grid__item">
+                <div class="project-grid__thumb"></div>
+                <div class="project-grid__meta">
+                  <p class="project-grid__title">In Transit</p>
+                  <p class="project-grid__desc">
+                    Portraits made while moving between cities and homes.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PUBLICATIONS -->
+        <section class="slide slide--dark" id="publications">
+          <div class="slide__inner slide__inner--two-col">
+            <div class="slide__col slide__col--text">
+              <p class="section-label">RESEARCH &amp; TEXTS</p>
+              <h2 class="section-heading">PUBLICATIONS</h2>
+              <p class="body-text body-text--muted">
+                A selection of written and visual research outputs. Full list and
+                citation details available via Google Scholar.
+              </p>
+            </div>
+
+            <div class="slide__col slide__col--list">
+              <ol class="pub-list">
+                <li>
+                  <span class="pub-list__title">
+                    &ldquo;On Looking Sideways: Visual Narratives of the
+                    Everyday&rdquo;
+                  </span>
+                  <span class="pub-list__meta">
+                    Journal · 2025 · Co-authored with Collaborator Name
+                  </span>
+                </li>
+                <li>
+                  <span class="pub-list__title">
+                    &ldquo;Soft Architecture: Images, Space, and Care&rdquo;
+                  </span>
+                  <span class="pub-list__meta">
+                    Edited Volume Chapter · 2024
+                  </span>
+                </li>
+                <li>
+                  <span class="pub-list__title">
+                    &ldquo;Fragments, Families, Frames&rdquo;
+                  </span>
+                  <span class="pub-list__meta">
+                    Exhibition Catalogue Essay · 2023
+                  </span>
+                </li>
+                <li>
+                  <span class="pub-list__title">
+                    &ldquo;Notes on Working in the In-Between&rdquo;
+                  </span>
+                  <span class="pub-list__meta">
+                    Online Journal · 2022
+                  </span>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="page-footer">
+        <span>&copy; <span id="footer-year"></span> Your Name.</span>
+        <span>All images and texts reserved.</span>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+

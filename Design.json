@@ -1,0 +1,237 @@
+{
+    "designSystem": {
+      "meta": {
+        "name": "Photography Portfolio Presentation System",
+        "style": "Bold Retro-Modern Editorial",
+        "use_case": "Professional creative portfolio / slide deck",
+        "aspect_ratio": "16:9",
+        "language_direction": "LTR"
+      },
+  
+      "colorPalette": {
+        "primary": {
+          "name": "Forest Green",
+          "hex": "#1E4A35",
+          "usage": ["hero backgrounds", "accent slide backgrounds", "dark contrast panels"]
+        },
+        "secondary": {
+          "name": "Blush Pink",
+          "hex": "#F2C4C0",
+          "usage": ["light slide backgrounds", "body text panels", "content slides"]
+        },
+        "text_on_dark": {
+          "name": "Soft Cream / Off-White",
+          "hex": "#F5E6DF",
+          "usage": ["headings on dark backgrounds", "hero title fill"]
+        },
+        "text_on_light": {
+          "name": "Deep Forest Green",
+          "hex": "#1E4A35",
+          "usage": ["headings on light backgrounds", "body text"]
+        },
+        "accent": {
+          "name": "Warm Mauve (background surround)",
+          "hex": "#C4A0A0",
+          "usage": ["outer presentation background / stage color"]
+        },
+        "neutrals": {
+          "white": "#FFFFFF",
+          "near_black": "#111111"
+        },
+        "pairing_rule": "Always alternate: dark-background slide → light-background slide. Never use two dark or two light slides consecutively without intent."
+      },
+  
+      "typography": {
+        "heading_display": {
+          "role": "Hero / Slide Title",
+          "style": "Ultra-bold, condensed or wide serif/display",
+          "weight": 900,
+          "case": "UPPERCASE",
+          "size_range": "64px–120px",
+          "letter_spacing": "-0.5px to 0px",
+          "line_height": 0.9,
+          "effect": "Arched / curved baseline on hero slide (text follows arc path)",
+          "color_on_dark": "#F5E6DF",
+          "color_on_light": "#1E4A35",
+          "note": "The main title can overflow the slide boundary for dramatic effect"
+        },
+        "heading_section": {
+          "role": "Section Title (e.g. SOBRE MI, EXPERIENCIA PROFESIONAL)",
+          "style": "Bold display, all caps",
+          "weight": 800,
+          "case": "UPPERCASE",
+          "size_range": "32px–52px",
+          "alignment": "left or right depending on layout column",
+          "color_on_dark": "#F5E6DF",
+          "color_on_light": "#1E4A35"
+        },
+        "heading_sub": {
+          "role": "Sub-heading / Label (e.g. Director de proyecto)",
+          "style": "Bold, sentence case",
+          "weight": 700,
+          "size_range": "14px–18px",
+          "color": "#1E4A35"
+        },
+        "body": {
+          "role": "Body / Description text",
+          "style": "Regular, readable sans-serif",
+          "weight": 400,
+          "size_range": "10px–13px",
+          "line_height": 1.5,
+          "color": "#1E4A35",
+          "note": "Often lorem ipsum placeholder in templates — keep text blocks compact"
+        },
+        "nav_list": {
+          "role": "Table of Contents / Bullet Navigation",
+          "style": "Small caps or uppercase, spaced list",
+          "weight": 600,
+          "size_range": "10px–13px",
+          "case": "UPPERCASE",
+          "list_style": "bullet dot • or dash —"
+        },
+        "label_meta": {
+          "role": "Name / Date meta info",
+          "style": "Regular or medium, sentence case",
+          "weight": 500,
+          "size_range": "12px–14px",
+          "placement": "bottom-left and bottom-right of hero slide"
+        },
+        "font_personality": "Retro bold display + clean neutral body. Contrast between expressive headers and restrained body text is essential to the style."
+      },
+  
+      "layout": {
+        "grid": {
+          "type": "12-column implicit grid",
+          "gutters": "24px–40px",
+          "margins": "48px–64px horizontal, 40px–56px vertical"
+        },
+        "slide_types": [
+          {
+            "id": "hero",
+            "name": "Cover / Hero Slide",
+            "background": "primary (dark green)",
+            "composition": "Full-bleed cutout photo centered, large arched display title behind/around subject, meta text bottom-left and bottom-right",
+            "photo_treatment": "Subject cut out from background, placed on solid color — no drop shadow, clean edge",
+            "title_position": "Spanning full width, arched/curved baseline, partially behind subject"
+          },
+          {
+            "id": "toc",
+            "name": "Table of Contents Slide",
+            "background": "secondary (blush pink)",
+            "composition": "Left 40% — decorative prop image (camera/object) + section label + large bold heading. Right 60% — vertical bullet list of all section names",
+            "columns": 2,
+            "heading_alignment": "bottom-left",
+            "list_alignment": "top-right"
+          },
+          {
+            "id": "experience",
+            "name": "Professional Experience / Two-Role Slide",
+            "background": "secondary (blush pink)",
+            "composition": "Left 60% — two stacked role blocks (title + body paragraph each). Right 40% — large bold section label + prop/equipment photo bottom-right",
+            "columns": 2,
+            "photo_treatment": "Equipment/object photo, partial bleed at edge"
+          },
+          {
+            "id": "about",
+            "name": "About Me Slide",
+            "background": "primary (dark green)",
+            "composition": "Left 40% — portrait photo with decorative circular arrow element. Right 60% — body paragraph + large bold section heading bottom",
+            "columns": 2,
+            "photo_treatment": "Person photo, slightly cropped, no border",
+            "decorative_elements": ["circle outline", "curved arrow annotation"]
+          },
+          {
+            "id": "project_grid",
+            "name": "Project / Category Showcase Slide",
+            "background": "primary (dark green)",
+            "composition": "Left/top — label + body text. Right — 2×3 or 3×2 photo mosaic grid",
+            "columns": 2,
+            "grid_photos": {
+              "columns": 3,
+              "rows": 2,
+              "gap": "4px–8px",
+              "border_radius": "0px (sharp edges)"
+            },
+            "heading_position": "bottom-right, large bold"
+          },
+          {
+            "id": "fashion_editorial",
+            "name": "Fashion / Editorial Category Slide",
+            "background": "secondary (blush pink)",
+            "composition": "Left — large bold multi-line section title + small body text. Right — 2×3 photo mosaic grid",
+            "columns": 2
+          },
+          {
+            "id": "portrait_mosaic",
+            "name": "Portrait / People Showcase Slide",
+            "background": "secondary (blush pink)",
+            "composition": "Full-width 3×2 photo mosaic spanning most of the slide, no additional text overlay (or minimal)",
+            "columns": 1,
+            "grid_photos": {
+              "columns": 3,
+              "rows": 2,
+              "gap": "4px–8px"
+            }
+          }
+        ]
+      },
+  
+      "photoTreatment": {
+        "cutout_subjects": "Remove background from portrait photos, place directly on slide background color",
+        "prop_images": "Full image shown, no frame, no shadow — often slightly cropped at edge for dynamism",
+        "mosaic_grids": {
+          "arrangement": "Uniform cells, tight gap, no border radius, no frames",
+          "variety": "Mix orientations (portrait + landscape) within same grid for visual rhythm"
+        },
+        "general_rule": "Photos are never framed with borders or drop shadows. They exist as raw elements within the layout."
+      },
+  
+      "decorativeElements": {
+        "arrows": {
+          "style": "Hand-drawn or thin stroke curved arrow",
+          "color": "#F5E6DF or #1E4A35",
+          "usage": "Call-out annotation pointing from text to subject"
+        },
+        "circles": {
+          "style": "Thin stroke circle outline (not filled)",
+          "usage": "Behind or around subject photo for visual framing"
+        },
+        "dividers": "None — spacing and color contrast replace dividers",
+        "icons": "Minimal — small camera/prop icons used contextually, not decoratively"
+      },
+  
+      "spacing": {
+        "slide_padding": "48px–64px all sides",
+        "between_text_blocks": "16px–24px",
+        "between_sections": "32px–48px",
+        "photo_to_text_gap": "24px–40px",
+        "mosaic_grid_gap": "4px–8px"
+      },
+  
+      "designPrinciples": [
+        "Alternate dark and light slides for visual rhythm — never two same-tone slides in a row without purpose",
+        "Typography does the heavy lifting — the headline IS the design on most slides",
+        "Photos are raw, unframed, and treated as design elements not decorated assets",
+        "Two-column asymmetric layouts dominate — text column and visual column, not equal",
+        "Whitespace is generous within light slides; dark slides feel more dramatic and immersive",
+        "The color palette is strictly binary (dark green ↔ blush pink) with cream type — no additional colors",
+        "Decorative elements are sparse and hand-crafted in feel (arrows, circles) — never digital/geometric flourishes",
+        "All caps headings with extreme weight contrast against light body text is the core typographic formula"
+      ],
+  
+      "replicationInstructions": {
+        "for_AI_cursor": [
+          "Use a strict two-color background system: #1E4A35 and #F2C4C0 only",
+          "All slide headings must be uppercase, weight 800–900, large enough to feel oversized",
+          "For hero slides: implement SVG text on arc path or CSS transform for curved title effect",
+          "Photo cutouts: use CSS background-blend-mode or provide pre-cut PNG assets",
+          "Mosaic grids: CSS Grid with 3 columns, 2 rows, gap: 4px, no border-radius",
+          "Maintain 16:9 aspect ratio (1280×720 or 1920×1080) for all slides",
+          "Two-column layouts: use 40/60 or 35/65 splits — never 50/50",
+          "Font stack suggestion: 'Anton', 'Bebas Neue', or 'Black Han Sans' for display; 'Inter' or 'DM Sans' for body",
+          "Never add box shadows, gradients, or additional accent colors",
+          "Decorative arrows: use thin SVG path with arrowhead marker, stroke-width: 1.5px"
+        ]
+      }
+    }
+  }
